@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+      background-color: yellowgreen;
+}
+.headers{
+   
+   
+    margin: 0 auto;
+  
+   
+}
+.nav-bar {
+     margin-top: 32px;
+     display: flex;
+     align-items: center;
+   
+}
+a{
+    text-decoration: none;
+    font-family: "Inter";
+}
+
+.nav-content{
+     width: 8vh;
+    margin: 0 auto;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(213, 252, 137);
+    border-radius: 6px;
+  
+}  
+
+.active{
+    display: flex;
+    flex-direction: column;
+  
+}
+ul li {
+    list-style-type: none;
+   
+  
+   
+}
+
+.nav-content a {
+    color: black;
+   
+    padding: 0.675rem;
+      border-radius: 6px;
+}
+
+.nav-content a:hover{
+     background-color: rgb(163, 144, 144);
+     transition: color 0.3s ease-in;
+}
+.icon-menu{
+    display: flex;
+    width: 24px;
+    height: 24px;
+    background: url("./menu.svg");
+    position: absolute;
+    left: 20%;
+    cursor: pointer;
+    
+}
+main{
+
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+main section{
+    width: 560px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 400px;
+    border-radius:0.5rem;
+   
+    
+} 
+section .container{
+    width: 100%;
+       margin-top: 2em;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;  
+        gap: 20px;
+    position: relative;
+      
+}
+.content{
+    margin-top: 2em;
+    width: 100%;
+    
+  
+}
+.content li {
+    list-style-type: none;
+    font-weight: 500;
+    font-family: sans-serif;
+    padding: 0.675rem;
+    background-color: rgb(154, 205, 101);
+    width: 90%;
+    padding: 20px;
+    border-bottom: 3px solid black;
+    margin-top: 15px;
+}
+.displayEl{
+    padding: 0.675rem;
+    border-radius: 0.5rem;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    
+    color: black;
+  flex: 1;
+
+   
+}
+
+.buttonEl{
+   width: 80px;
+   height: 40px;
+ 
+   border: none;
+   background-color: rgb(202, 223, 161);
+
+    font-family: sans-serif;
+    font-weight: 600;
+    transition: color 400ms ease;
+    cursor:pointer;
+    border-radius: 0.5rem;
+    position: absolute;
+    right: 0;
+    
+
+}
+.buttonEl:hover{
+     background-color: rgb(113, 167, 5);
+}
+footer{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        height: 8vh;
+        background-color: rgb(170, 146, 146);
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+
+}
+
+/*
+Daqui pra baixo vem o layout responsivo 
+vou implementar  para o mobile first
+*/
+
+
+@media screen and (max-width:900px){
+     
+    .nav-content {
+        justify-content: space-around;
+        align-items: center;
+        gap: 20px;
+    }
+    .icon-menu{
+   
+      left: 10%;
+
+    }
+}
+
+
+@media screen and (max-width: 400px){
+
+    .headers {
+        display: flex;
+        justify-content: center;
+    }
+    .nav-bar {
+      
+          flex-grow: 1;
+        justify-content: center;
+    }
+    .nav-bar .nav-content{
+        flex-grow: 1;
+        background-color: rgb(213, 252, 137);
+        flex-direction: row;
+        justify-content: center;
+
+
+      
+    }
+
+    .icon-menu{
+        left: 10px;
+    }
+    main  {
+       
+    }
+    .container{
+    
+    flex-direction: column;
+    position: relative;
+        
+    }
+ .displayEl{
+    width: 300px;
+  
+   
+ }  
+ .buttonEl {
+  
+    width: 80px;
+    height: 50px;
+    position: relative;
+    right: 0;
+    bottom: 0;
+ }
+.content {
+    display: flex;
+    justify-content: center;
+}
+ .content li{
+     width: 60%;
+     border-radius: 6px;
+   
+    
+ }
+}
